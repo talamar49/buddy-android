@@ -20,7 +20,7 @@ import org.json.JSONObject;
  * The private key is kept out of Buddy's Linux, where an agent with Linux tools could copy it: it stays in Buddy's own
  * storage and, for each command, goes through a pipe into an ssh-agent of that command's own, which confirms one use
  * only (ssh-add -c with a confirm program that says yes once, then ends the agent). Another process in Buddy's Linux
- * could still race for that one use; it's kept short, not impossible. Every command shows on an approval card first.
+ * could still race for that one use; it's kept short, not impossible. Commands require a card by default.
  */
 final class Computers {
     private Computers() {
@@ -72,14 +72,25 @@ final class Computers {
         sp(c).edit().putString("all", a.toString()).apply();
     }
 
-    static void add(Context c, Computer m) {
+    static synchronized void add(Context c, Computer m) {
         List<Computer> list = all(c);
         list.removeIf(o -> o.name.equalsIgnoreCase(m.name));
         list.add(m);
         save(c, list);
     }
 
-    static void remove(Context c, String id) {
+    static synchronized void setAsk(Context c, String id, boolean ask) {
+        List<Computer> list = all(c);
+        for (int i = 0; i < list.size(); i++) {
+            Computer m = list.get(i);
+            if (!m.id.equals(id)) continue; // a replacement with the same name gets a new id
+            list.set(i, new Computer(m.id, m.name, m.host, m.user, m.port, ask ? "each" : "trusted"));
+            save(c, list);
+            return;
+        }
+    }
+
+    static synchronized void remove(Context c, String id) {
         List<Computer> list = all(c);
         list.removeIf(o -> o.id.equals(id));
         save(c, list);

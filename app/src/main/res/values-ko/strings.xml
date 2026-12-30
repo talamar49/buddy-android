@@ -1989,7 +1989,13 @@
     <string name="watch_talk_failed">잘 안됐어요. 다시 시도하세요.</string>
     <string name="watch_talk_taken">그사이 휴대폰 마이크가 사용됐어요.</string>
     <string name="computers_title">에이전트가 작업할 수 있는 컴퓨터</string>
-    <string name="computers_intro">에이전트가 SSH로 내 컴퓨터에서 터미널에서 하듯이 명령어를 실행해요. 명령어는 먼저 카드에 표시돼요.</string>
+    <string name="computers_intro">기본적으로 SSH 명령마다 승인을 요청합니다.</string>
+    <string name="computers_ask">%1$s에서 명령마다 확인</string>
+    <string name="computers_trusted">신뢰함: Buddy 채팅에서 확인 없이 명령 실행 가능</string>
+    <string name="computers_trust_title">%1$s에서 확인을 중지할까요?</string>
+    <string name="computers_trust_warning">예약 작업을 비롯한 모든 Buddy 채팅에서 승인 없이 %1$s 권한으로 명령을 실행할 수 있습니다. 잘못된 지시로 파일이 노출되거나 데이터가 삭제되거나 설정이 변경될 수 있습니다. 명령은 채팅 기록에 남습니다. 다시 확인하려면 스위치를 켜세요.</string>
+    <string name="computers_trust_action">확인 중지</string>
+    <string name="computers_no_card">%1$s에서 확인 없이 실행: %2$s</string>
     <string name="computers_mode_each">명령어마다 먼저 묻기</string>
     <string name="computers_remove_text">에이전트가 더 이상 이 컴퓨터에 접근할 수 없어요. Buddy의 키는 컴퓨터에서 직접 지울 때까지 authorized_keys에 남아 있어요.</string>
     <string name="computers_add">컴퓨터 추가</string>

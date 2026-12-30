@@ -2336,7 +2336,13 @@
     <string name="watch_talk_failed">没有成功。请重试。</string>
     <string name="watch_talk_taken">这期间手机的麦克风被占用了。</string>
     <string name="computers_title">智能体可以操作的电脑</string>
-    <string name="computers_intro">智能体通过 SSH 在你自己的电脑上运行命令，就像你在终端里操作一样。命令会先显示在卡片上。</string>
+    <string name="computers_intro">默认情况下，Buddy 会在运行每条 SSH 命令前请求批准。</string>
+    <string name="computers_ask">在 %1$s 上运行每条命令前询问</string>
+    <string name="computers_trusted">已信任：Buddy 聊天可直接执行命令，无需询问</string>
+    <string name="computers_trust_title">停止在 %1$s 上询问？</string>
+    <string name="computers_trust_warning">所有 Buddy 聊天（包括定时任务）都能以 %1$s 的身份执行命令，无需批准。误导性指令可能导致文件泄露、数据删除或设置更改。命令会记录在聊天历史中。重新打开开关即可恢复询问。</string>
+    <string name="computers_trust_action">停止询问</string>
+    <string name="computers_no_card">在 %1$s 上未经询问执行：%2$s</string>
     <string name="computers_mode_each">每条命令前先询问</string>
     <string name="computers_remove_text">智能体将无法再访问它。Buddy 的密钥会一直留在它的 authorized_keys 中，直到你在那里删除。</string>
     <string name="computers_add">添加电脑</string>

@@ -338,8 +338,20 @@ public class OtherDevicesActivity extends Screen {
         List<Computers.Computer> all = Computers.all(this);
         LinearLayout g = rowGroup(this, CARD, 16);
         for (Computers.Computer m : all) {
-            g.addView(paired(m.name, m.where() + " · " + getString(R.string.computers_mode_each), getString(R.string.computers_remove_text),
+            boolean ask = !"trusted".equals(m.mode);
+            g.addView(paired(m.name, m.where(), getString(R.string.computers_remove_text),
                     () -> Computers.remove(this, m.id)), full());
+            g.addView(switchRow(this, getString(R.string.computers_ask, m.name),
+                    getString(ask ? R.string.computers_mode_each : R.string.computers_trusted), ask, on -> {
+                if (on) Computers.setAsk(this, m.id, true);
+                render(); // keep asking if the warning is dismissed
+                if (!on) confirmSheet(this, getString(R.string.computers_trust_title, m.name),
+                        getString(R.string.computers_trust_warning, m.where()),
+                        getString(R.string.computers_trust_action), true, true, () -> {
+                            Computers.setAsk(this, m.id, false);
+                            render();
+                        });
+            }), full());
         }
         if (!all.isEmpty()) body.addView(g, side(8));
         Button add = button(this, getString(R.string.computers_add), true);

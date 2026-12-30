@@ -2346,7 +2346,13 @@
     <string name="watch_talk_failed">No funcionó. Inténtalo de nuevo.</string>
     <string name="watch_talk_taken">Mientras tanto se usó el micrófono del teléfono.</string>
     <string name="computers_title">Ordenadores en los que pueden trabajar los agentes</string>
-    <string name="computers_intro">Los agentes ejecutan comandos en tus propios ordenadores por SSH, como lo harías tú en una terminal. Los comandos aparecen antes en una tarjeta.</string>
+    <string name="computers_intro">Por defecto, Buddy pide permiso antes de cada comando SSH.</string>
+    <string name="computers_ask">Preguntar antes de cada comando en %1$s</string>
+    <string name="computers_trusted">De confianza: los chats de Buddy ejecutan comandos sin preguntar</string>
+    <string name="computers_trust_title">¿Dejar de preguntar en %1$s?</string>
+    <string name="computers_trust_warning">Cualquier chat de Buddy, incluidas las tareas programadas, podrá ejecutar comandos como %1$s sin permiso. Una instrucción engañosa podría exponer archivos, borrar datos o cambiar ajustes. Los comandos se guardan en el historial del chat. Reactiva el interruptor para volver a pedir permiso.</string>
+    <string name="computers_trust_action">Dejar de preguntar</string>
+    <string name="computers_no_card">Sin preguntar en %1$s: %2$s</string>
     <string name="computers_mode_each">Pregunta antes de cada comando</string>
     <string name="computers_remove_text">Los agentes ya no pueden llegar a él. La clave de Buddy sigue en su authorized_keys hasta que la quites allí.</string>
     <string name="computers_add">Añadir un ordenador</string>

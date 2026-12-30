@@ -2000,7 +2000,13 @@
     <string name="watch_talk_failed">यह नहीं हो पाया। फिर से कोशिश करें।</string>
     <string name="watch_talk_taken">इस बीच फ़ोन का माइक्रोफ़ोन कहीं और इस्तेमाल हुआ।</string>
     <string name="computers_title">कंप्यूटर जिन पर एजेंट काम कर सकते हैं</string>
-    <string name="computers_intro">एजेंट SSH के ज़रिए आपके अपने कंप्यूटरों पर कमांड चलाते हैं, जैसे आप टर्मिनल में चलाते। कमांड पहले एक कार्ड पर दिखती हैं।</string>
+    <string name="computers_intro">डिफ़ॉल्ट रूप से Buddy हर SSH कमांड से पहले अनुमति माँगता है।</string>
+    <string name="computers_ask">%1$s पर हर कमांड से पहले पूछें</string>
+    <string name="computers_trusted">भरोसेमंद: Buddy चैट बिना पूछे कमांड चला सकती हैं</string>
+    <string name="computers_trust_title">%1$s पर पूछना बंद करें?</string>
+    <string name="computers_trust_warning">हर Buddy चैट और तय समय के काम बिना अनुमति %1$s के रूप में कमांड चला सकते हैं। भ्रामक निर्देश फ़ाइलें उजागर कर सकते हैं, डेटा मिटा सकते हैं या सेटिंग बदल सकते हैं। कमांड चैट के इतिहास में दिखती हैं। फिर से अनुमति माँगने के लिए स्विच चालू करें।</string>
+    <string name="computers_trust_action">पूछना बंद करें</string>
+    <string name="computers_no_card">%1$s पर बिना पूछे: %2$s</string>
     <string name="computers_mode_each">हर कमांड से पहले पूछता है</string>
     <string name="computers_remove_text">एजेंट अब उस तक नहीं पहुंच सकते। Buddy की कुंजी उसकी authorized_keys में तब तक रहती है जब तक आप उसे वहां से नहीं हटाते।</string>
     <string name="computers_add">कंप्यूटर जोड़ें</string>

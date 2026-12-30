@@ -75,8 +75,8 @@ final class Tools {
         t.put(tool("run_on_computer",
                 "Run a command on one of the user's own computers over SSH (they set these up in Buddy's Settings → "
                         + "Other devices). It runs in that computer's shell (cmd.exe on Windows unless its SSH server says "
-                        + "otherwise) as the user who added it, with no terminal: nothing interactive. The user approves "
-                        + "commands on a card first. Returns the output and the exit code."
+                        + "otherwise) as the user who added it, with no terminal: nothing interactive. Buddy asks before "
+                        + "each command unless the user turned that off for this computer in Buddy chats. Returns the output and the exit code."
                         + (pcs.isEmpty() ? " No computer is set up yet: say how to add one if the user asks for this."
                         : " Computers: " + pcs + "."),
                 props().put("computer", strProp("The computer's name as set up in Buddy"))
@@ -1105,7 +1105,7 @@ final class Tools {
         }
     }
 
-    /** run_on_computer: a command on one of the user's computers, after their OK (see Computers). */
+    /** run_on_computer: the saved computer, never the caller, determines the approval mode. */
     private String runOnComputer(JSONObject a) throws Exception {
         if (othersRun()) return "Not run: a notification rule's run can't use the user's computers.";
         Computers.Computer m = Computers.find(svc, a.optString("computer"));
@@ -1116,8 +1116,13 @@ final class Tools {
         }
         String command = a.optString("command").trim();
         if (command.isEmpty()) return "Say which command to run.";
-        String answer = svc.askConfirm(svc.getString(R.string.tools_card_computer, m.name, SeenText.command(command, Ui.rtl(svc))), false); // every one
-        if (!answer.startsWith("APPROVED")) return "Not run. " + answer;
+        String chat = McpServer.CALLER_CHAT.get();
+        if (ComputerApproval.ask(m.mode, chat)) {
+            String answer = svc.askConfirm(svc.getString(R.string.tools_card_computer, m.name, SeenText.command(command, Ui.rtl(svc))), false);
+            if (!answer.startsWith("APPROVED")) return "Not run. " + answer;
+        } else {
+            noteInChat(chat, svc.getString(R.string.computers_no_card, m.name, SeenText.command(command, Ui.rtl(svc))));
+        }
         svc.showActivity(svc.getString(R.string.activity_computer, m.name), pictureKey());
         int timeout = Math.max(5, Math.min(600, a.optInt("timeout_s", 120)));
         return Computers.run(svc, m, command, timeout);

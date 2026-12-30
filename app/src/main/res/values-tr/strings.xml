@@ -2007,7 +2007,13 @@
     <string name="watch_talk_failed">Olmadı. Tekrar deneyin.</string>
     <string name="watch_talk_taken">Bu sırada telefonun mikrofonu kullanıldı.</string>
     <string name="computers_title">Ajanların çalışabileceği bilgisayarlar</string>
-    <string name="computers_intro">Ajanlar kendi bilgisayarlarınızda SSH üzerinden, sizin bir terminalde yapacağınız gibi komut çalıştırır. Komutlar önce bir kartta gösterilir.</string>
+    <string name="computers_intro">Buddy varsayılan olarak her SSH komutundan önce izin ister.</string>
+    <string name="computers_ask">%1$s üzerinde her komuttan önce sor</string>
+    <string name="computers_trusted">Güvenilir: Buddy sohbetleri sormadan komut çalıştırabilir</string>
+    <string name="computers_trust_title">%1$s üzerinde sormayı durdurmak istiyor musunuz?</string>
+    <string name="computers_trust_warning">Zamanlanmış görevler dahil tüm Buddy sohbetleri onay almadan %1$s olarak komut çalıştırabilir. Yanıltıcı talimatlar dosyaları açığa çıkarabilir, verileri silebilir veya ayarları değiştirebilir. Komutlar sohbet geçmişinde görünür. Tekrar izin istemek için anahtarı açın.</string>
+    <string name="computers_trust_action">Sormayı durdur</string>
+    <string name="computers_no_card">%1$s üzerinde sormadan: %2$s</string>
     <string name="computers_mode_each">Her komuttan önce sorar</string>
     <string name="computers_remove_text">Ajanlar artık ona ulaşamaz. Buddy\'nin anahtarı, siz oradan silene kadar authorized_keys dosyasında kalır.</string>
     <string name="computers_add">Bilgisayar ekle</string>

@@ -2378,7 +2378,13 @@
     <string name="watch_talk_failed">Не получилось. Попробуйте ещё раз.</string>
     <string name="watch_talk_taken">Тем временем использовался микрофон телефона.</string>
     <string name="computers_title">Компьютеры, на которых могут работать агенты</string>
-    <string name="computers_intro">Агенты выполняют команды на ваших компьютерах по SSH, как вы сами в терминале. Сначала команды показываются на карточке.</string>
+    <string name="computers_intro">По умолчанию Buddy запрашивает разрешение перед каждой командой SSH.</string>
+    <string name="computers_ask">Спрашивать перед каждой командой на %1$s</string>
+    <string name="computers_trusted">Доверенный компьютер: чаты Buddy могут выполнять команды без запроса</string>
+    <string name="computers_trust_title">Перестать спрашивать на %1$s?</string>
+    <string name="computers_trust_warning">Все чаты Buddy, включая задания по расписанию, смогут выполнять команды от имени %1$s без разрешения. Обманная инструкция может раскрыть файлы, удалить данные или изменить настройки. Команды видны в истории чата. Включите переключатель, чтобы вернуть запросы.</string>
+    <string name="computers_trust_action">Не спрашивать</string>
+    <string name="computers_no_card">Без запроса на %1$s: %2$s</string>
     <string name="computers_mode_each">Спрашивает перед каждой командой</string>
     <string name="computers_remove_text">Агенты больше не смогут до него добраться. Ключ Buddy останется в его authorized_keys, пока вы не удалите его там.</string>
     <string name="computers_add">Добавить компьютер</string>

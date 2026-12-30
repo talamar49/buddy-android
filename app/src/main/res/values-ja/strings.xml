@@ -1990,7 +1990,13 @@
     <string name="watch_talk_failed">うまくいきませんでした。もう一度お試しください。</string>
     <string name="watch_talk_taken">その間にスマホのマイクが使われました。</string>
     <string name="computers_title">エージェントが作業できるパソコン</string>
-    <string name="computers_intro">エージェントは SSH 経由で、ターミナルで操作するのと同じようにあなたのパソコンでコマンドを実行します。コマンドは先にカードに表示されます。</string>
+    <string name="computers_intro">既定では SSH コマンドごとに承認を求めます。</string>
+    <string name="computers_ask">%1$s でコマンドごとに確認する</string>
+    <string name="computers_trusted">信頼済み：Buddy のチャットは確認なしで実行できます</string>
+    <string name="computers_trust_title">%1$s で確認を停止しますか？</string>
+    <string name="computers_trust_warning">予約タスクを含むすべての Buddy チャットが、承認なしに %1$s としてコマンドを実行できます。誤った指示によりファイルの流出、データの削除、設定の変更が起こり得ます。コマンドはチャット履歴に残ります。再び確認するにはスイッチをオンにしてください。</string>
+    <string name="computers_trust_action">確認を停止</string>
+    <string name="computers_no_card">%1$s で確認なし：%2$s</string>
     <string name="computers_mode_each">コマンドごとに確認する</string>
     <string name="computers_remove_text">エージェントはこのパソコンにアクセスできなくなります。Buddy のキーは、パソコン側で削除するまで authorized_keys に残ります。</string>
     <string name="computers_add">パソコンを追加</string>

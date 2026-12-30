@@ -746,7 +746,7 @@ const T = /*phone*/null || {
   "computers_check_add": "Check and add",
   "computers_copy_key": "Copy key",
   "computers_host": "Address (Tailscale name or IP)",
-  "computers_intro": "Agents run commands on your own computers over SSH, the way you would in a terminal. The commands show on a card first.",
+  "computers_intro": "Agents run commands on your computers over SSH. By default, you review each command first.",
   "computers_key_info": "Add this line to the computer’s ~/.ssh/authorized_keys (on Windows: turn on OpenSSH Server, then the same file in your user folder, or administrators_authorized_keys for an admin account):",
   "computers_key_making": "Making Buddy’s key…",
   "computers_name_default": "My PC",
@@ -3523,7 +3523,7 @@ function drawDevices(col) {
   if (d.computers.length) {
     const cl = el('div', {class: 'files'});
     for (const m of d.computers) cl.append(el('div', {class: 'frow'}, el('span', {class: 'nm'}, el('span', {class: 'tile'}, icon(I.devices, 18)),
-        el('span', {}, m.name, el('small', {}, m.where))),
+        el('span', {}, m.name, el('small', {}, m.where, m.approval ? ' · ' + m.approval : ''))),
       el('button', {class: 'btn small deny', onclick: () => confirmRemove(fmt(T.web_remove_title,m.name),
         T.computers_remove_text, T.setup_remove, async () => {
           try { await api('/web/computer-remove', {id: m.id}); } catch (e) {}

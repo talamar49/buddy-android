@@ -2470,7 +2470,13 @@
     <string name="watch_talk_failed">Chưa được. Hãy thử lại.</string>
     <string name="watch_talk_taken">Micrô của điện thoại đã được dùng trong lúc đó.</string>
     <string name="computers_title">Máy tính mà tác nhân có thể làm việc</string>
-    <string name="computers_intro">Tác nhân chạy lệnh trên máy tính của chính bạn qua SSH, như bạn làm trong terminal. Lệnh hiện trên một thẻ trước.</string>
+    <string name="computers_intro">Theo mặc định, Buddy hỏi trước mỗi lệnh SSH.</string>
+    <string name="computers_ask">Hỏi trước mỗi lệnh trên %1$s</string>
+    <string name="computers_trusted">Đáng tin cậy: các cuộc trò chuyện Buddy có thể chạy lệnh mà không cần hỏi</string>
+    <string name="computers_trust_title">Ngừng hỏi trên %1$s?</string>
+    <string name="computers_trust_warning">Mọi cuộc trò chuyện Buddy, kể cả tác vụ theo lịch, có thể chạy lệnh với quyền của %1$s mà không cần phê duyệt. Chỉ dẫn gây hiểu lầm có thể làm lộ tệp, xóa dữ liệu hoặc thay đổi cài đặt. Lệnh được ghi trong lịch sử trò chuyện. Bật lại công tắc để yêu cầu phê duyệt.</string>
+    <string name="computers_trust_action">Ngừng hỏi</string>
+    <string name="computers_no_card">Không hỏi trên %1$s: %2$s</string>
     <string name="computers_mode_each">Hỏi trước mỗi lệnh</string>
     <string name="computers_remove_text">Tác nhân không truy cập được máy đó nữa. Khóa của Buddy vẫn ở trong authorized_keys của máy cho đến khi bạn tự xóa ở đó.</string>
     <string name="computers_add">Thêm máy tính</string>

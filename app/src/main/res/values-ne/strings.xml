@@ -1893,7 +1893,13 @@
     <string name="watch_talk_failed">त्यो भएन। फेरि प्रयास गर्नुहोस्।</string>
     <string name="watch_talk_taken">यसबीच फोनको माइक्रोफोन अन्त प्रयोग भयो।</string>
     <string name="computers_title">एजेन्टहरूले काम गर्न सक्ने कम्प्युटरहरू</string>
-    <string name="computers_intro">एजेन्टहरूले तपाईंले टर्मिनलमा गरेजस्तै SSH मार्फत तपाईंका आफ्नै कम्प्युटरमा कमान्ड चलाउँछन्। कमान्डहरू पहिले कार्डमा देखिन्छन्।</string>
+    <string name="computers_intro">पूर्वनिर्धारित रूपमा Buddy ले हरेक SSH आदेशअघि अनुमति माग्छ।</string>
+    <string name="computers_ask">%1$s मा हरेक आदेशअघि सोध्नुहोस्</string>
+    <string name="computers_trusted">विश्वसनीय: Buddy च्याटले नसोधी आदेश चलाउन सक्छ</string>
+    <string name="computers_trust_title">%1$s मा सोध्न बन्द गर्ने?</string>
+    <string name="computers_trust_warning">निर्धारित कामसहित जुनसुकै Buddy च्याटले अनुमति बिना %1$s का रूपमा आदेश चलाउन सक्छ। भ्रामक निर्देशनले फाइल सार्वजनिक गर्न, डेटा मेटाउन वा सेटिङ बदल्न सक्छ। आदेश च्याट इतिहासमा देखिन्छ। फेरि सोध्न स्विच खोल्नुहोस्।</string>
+    <string name="computers_trust_action">सोध्न बन्द गर्नुहोस्</string>
+    <string name="computers_no_card">%1$s मा नसोधी: %2$s</string>
     <string name="computers_mode_each">हरेक कमान्डअघि सोध्छ</string>
     <string name="computers_remove_text">एजेन्टहरू अब त्यहाँ पुग्न सक्दैनन्। तपाईंले त्यहाँबाट नहटाएसम्म Buddy को की यसको authorized_keys मा रहन्छ।</string>
     <string name="computers_add">कम्प्युटर थप्नुहोस्</string>

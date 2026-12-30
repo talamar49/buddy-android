@@ -2005,7 +2005,13 @@
     <string name="watch_talk_failed">Dat lukte niet. Probeer het opnieuw.</string>
     <string name="watch_talk_taken">De microfoon van de telefoon werd intussen gebruikt.</string>
     <string name="computers_title">Computers waarop agents kunnen werken</string>
-    <string name="computers_intro">Agents voeren opdrachten uit op je eigen computers via SSH, zoals jij dat in een terminal zou doen. De opdrachten verschijnen eerst op een kaart.</string>
+    <string name="computers_intro">Standaard vraagt Buddy voor elke SSH-opdracht toestemming.</string>
+    <string name="computers_ask">Voor elke opdracht op %1$s vragen</string>
+    <string name="computers_trusted">Vertrouwd: Buddy-chats mogen opdrachten uitvoeren zonder te vragen</string>
+    <string name="computers_trust_title">Niet meer vragen op %1$s?</string>
+    <string name="computers_trust_warning">Alle Buddy-chats, ook geplande taken, kunnen zonder toestemming opdrachten uitvoeren als %1$s. Misleidende instructies kunnen bestanden blootleggen, gegevens wissen of instellingen wijzigen. Opdrachten staan in de chatgeschiedenis. Zet de schakelaar weer aan om opnieuw toestemming te vragen.</string>
+    <string name="computers_trust_action">Niet meer vragen</string>
+    <string name="computers_no_card">Zonder te vragen op %1$s: %2$s</string>
     <string name="computers_mode_each">Vraagt voor elke opdracht</string>
     <string name="computers_remove_text">Agents kunnen hem niet meer bereiken. Buddy\'s sleutel blijft in zijn authorized_keys staan tot je hem daar weghaalt.</string>
     <string name="computers_add">Computer toevoegen</string>

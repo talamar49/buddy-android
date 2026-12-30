@@ -1873,7 +1873,13 @@
     <string name="watch_talk_failed">Nepovedlo se to. Zkuste to znovu.</string>
     <string name="watch_talk_taken">Mezitím se použil mikrofon telefonu.</string>
     <string name="computers_title">Počítače, na kterých mohou agenti pracovat</string>
-    <string name="computers_intro">Agenti spouštějí příkazy na vašich vlastních počítačích přes SSH, tak jako vy v terminálu. Příkazy se nejdřív zobrazí na kartě.</string>
+    <string name="computers_intro">Ve výchozím nastavení vyžaduje každý příkaz SSH souhlas.</string>
+    <string name="computers_ask">Ptát se před každým příkazem na %1$s</string>
+    <string name="computers_trusted">Důvěryhodný: chaty Buddy spouštějí příkazy bez dotazu</string>
+    <string name="computers_trust_title">Přestat se ptát na %1$s?</string>
+    <string name="computers_trust_warning">Každý chat Buddy včetně plánovaných úloh může spouštět příkazy jako %1$s bez souhlasu. Klamavý pokyn může odhalit soubory, smazat data nebo změnit nastavení. Příkazy najdete v historii chatu. Zapnutím přepínače obnovíte dotazy.</string>
+    <string name="computers_trust_action">Neptat se</string>
+    <string name="computers_no_card">Bez dotazu na %1$s: %2$s</string>
     <string name="computers_mode_each">Ptá se před každým příkazem</string>
     <string name="computers_remove_text">Agenti se k němu už nedostanou. Buddyho klíč zůstane v jeho souboru authorized_keys, dokud ho odtud neodeberete.</string>
     <string name="computers_add">Přidat počítač</string>

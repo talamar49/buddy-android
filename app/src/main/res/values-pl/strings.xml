@@ -2035,7 +2035,13 @@
     <string name="watch_talk_failed">Nie udało się. Spróbuj ponownie.</string>
     <string name="watch_talk_taken">W międzyczasie użyto mikrofonu telefonu.</string>
     <string name="computers_title">Komputery, na których mogą pracować agenci</string>
-    <string name="computers_intro">Agenci uruchamiają polecenia na twoich komputerach przez SSH, tak jak ty w terminalu. Polecenia najpierw pojawiają się na karcie.</string>
+    <string name="computers_intro">Domyślnie Buddy pyta o zgodę przed każdym poleceniem SSH.</string>
+    <string name="computers_ask">Pytaj przed każdym poleceniem na %1$s</string>
+    <string name="computers_trusted">Zaufany: czaty Buddy mogą wykonywać polecenia bez pytania</string>
+    <string name="computers_trust_title">Przestać pytać na %1$s?</string>
+    <string name="computers_trust_warning">Każdy czat Buddy, w tym zaplanowane zadania, może wykonywać polecenia jako %1$s bez zgody. Mylące instrukcje mogą ujawnić pliki, usunąć dane lub zmienić ustawienia. Polecenia są w historii czatu. Włącz opcję ponownie, aby przywrócić pytania.</string>
+    <string name="computers_trust_action">Nie pytaj</string>
+    <string name="computers_no_card">Bez pytania na %1$s: %2$s</string>
     <string name="computers_mode_each">Pyta przed każdym poleceniem</string>
     <string name="computers_remove_text">Agenci nie mogą już się z nim połączyć. Klucz Buddy zostaje w jego authorized_keys, dopóki go tam nie usuniesz.</string>
     <string name="computers_add">Dodaj komputer</string>

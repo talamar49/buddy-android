@@ -542,7 +542,8 @@ final class WebDevices {
                 JSONArray ds = new JSONArray(), cs = new JSONArray();
                 for (Device x : devices(c)) ds.put(new JSONObject().put("id", x.id).put("name", x.name).put("seen", Math.max(x.seen, x.added))
                         .put("me", x.id.equals(d.id)));
-                for (Computers.Computer m : Computers.all(c)) cs.put(new JSONObject().put("id", m.id).put("name", m.name).put("where", m.where()));
+                for (Computers.Computer m : Computers.all(c)) cs.put(new JSONObject().put("id", m.id).put("name", m.name).put("where", m.where())
+                        .put("approval", c.getString("trusted".equals(m.mode) ? R.string.computers_trusted : R.string.computers_mode_each)));
                 return json(new JSONObject().put("devices", ds).put("computers", cs).put("linux", Linux.installed(c)));
             }
             case "/web/device-remove": { // taking access away needs no card (this device too: then it's out)

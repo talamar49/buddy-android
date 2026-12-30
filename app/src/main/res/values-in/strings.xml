@@ -2337,7 +2337,13 @@
     <string name="watch_talk_failed">Itu tidak berhasil. Coba lagi.</string>
     <string name="watch_talk_taken">Sementara itu, mikrofon ponsel dipakai.</string>
     <string name="computers_title">Komputer tempat agen bisa bekerja</string>
-    <string name="computers_intro">Agen menjalankan perintah di komputer Anda sendiri lewat SSH, seperti yang Anda lakukan di terminal. Perintahnya tampil di kartu lebih dulu.</string>
+    <string name="computers_intro">Secara default, Buddy meminta izin sebelum setiap perintah SSH.</string>
+    <string name="computers_ask">Tanya sebelum setiap perintah di %1$s</string>
+    <string name="computers_trusted">Tepercaya: obrolan Buddy dapat menjalankan perintah tanpa bertanya</string>
+    <string name="computers_trust_title">Berhenti bertanya di %1$s?</string>
+    <string name="computers_trust_warning">Semua obrolan Buddy, termasuk tugas terjadwal, dapat menjalankan perintah sebagai %1$s tanpa izin. Instruksi menyesatkan dapat membocorkan berkas, menghapus data, atau mengubah setelan. Perintah tercatat di riwayat obrolan. Aktifkan kembali untuk meminta izin lagi.</string>
+    <string name="computers_trust_action">Berhenti bertanya</string>
+    <string name="computers_no_card">Tanpa bertanya di %1$s: %2$s</string>
     <string name="computers_mode_each">Bertanya sebelum setiap perintah</string>
     <string name="computers_remove_text">Agen tidak bisa lagi menjangkaunya. Kunci Buddy tetap ada di authorized_keys komputer itu sampai Anda menghapusnya di sana.</string>
     <string name="computers_add">Tambah komputer</string>

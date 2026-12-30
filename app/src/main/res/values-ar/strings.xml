@@ -2056,7 +2056,13 @@
     <string name="watch_talk_failed">لم ينجح ذلك. حاول مرة أخرى.</string>
     <string name="watch_talk_taken">استُخدم ميكروفون الهاتف في هذه الأثناء.</string>
     <string name="computers_title">حواسيب يمكن للوكلاء العمل عليها</string>
-    <string name="computers_intro">ينفّذ الوكلاء أوامر على حواسيبك الخاصة عبر SSH، كما تفعل أنت في الطرفية. تظهر الأوامر على بطاقة أولًا.</string>
+    <string name="computers_intro">يطلب الوكلاء موافقتك قبل كل أمر SSH افتراضيًا.</string>
+    <string name="computers_ask">السؤال قبل كل أمر على %1$s</string>
+    <string name="computers_trusted">موثوق: يمكن لمحادثات Buddy تنفيذ الأوامر دون سؤال</string>
+    <string name="computers_trust_title">إيقاف السؤال على %1$s؟</string>
+    <string name="computers_trust_warning">يمكن لأي محادثة في Buddy، بما فيها المهام المجدولة، تنفيذ أوامر بصلاحيات %1$s دون إذن. قد تكشف التعليمات المضللة ملفاتك أو تحذف بياناتك أو تغيّر الإعدادات. تُسجّل الأوامر في المحادثة. أعد تشغيل الخيار لاستعادة السؤال.</string>
+    <string name="computers_trust_action">إيقاف السؤال</string>
+    <string name="computers_no_card">دون سؤال على %1$s: %2$s</string>
     <string name="computers_mode_each">يسأل قبل كل أمر</string>
     <string name="computers_remove_text">لن يستطيع الوكلاء الوصول إليه بعد الآن. يبقى مفتاح Buddy في ملف authorized_keys الخاص به حتى تزيله من هناك.</string>
     <string name="computers_add">إضافة حاسوب</string>

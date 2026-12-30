@@ -2699,7 +2699,13 @@
 
     <!-- Computers agents can work on, over SSH (Computers, run_on_computer). -->
     <string name="computers_title">Computers agents can work on</string>
-    <string name="computers_intro">Agents run commands on your own computers over SSH, the way you would in a terminal. The commands show on a card first.</string>
+    <string name="computers_intro">Agents run commands on your computers over SSH. By default, you review each command first.</string>
+    <string name="computers_ask">Ask before each command on %1$s</string>
+    <string name="computers_trusted">Trusted: Buddy chats can run commands without asking</string>
+    <string name="computers_trust_title">Stop asking before commands on %1$s?</string>
+    <string name="computers_trust_warning">Any Buddy chat, including scheduled tasks, could run commands as %1$s without your approval. A misleading instruction could expose private files, delete data or change settings. Commands appear in chat history. Turn the switch back on to require approval again.</string>
+    <string name="computers_trust_action">Stop asking</string>
+    <string name="computers_no_card">Without asking on %1$s: %2$s</string>
     <string name="computers_mode_each">Asks before each command</string>
     <string name="computers_remove_text">Agents can’t reach it any more. Buddy’s key stays in its authorized_keys until you take it out there.</string>
     <string name="computers_add">Add a computer</string>

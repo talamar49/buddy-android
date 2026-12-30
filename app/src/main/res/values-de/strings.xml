@@ -2006,7 +2006,13 @@
     <string name="watch_talk_failed">Das hat nicht geklappt. Versuch es noch einmal.</string>
     <string name="watch_talk_taken">Inzwischen wurde das Mikrofon des Handys benutzt.</string>
     <string name="computers_title">Computer, auf denen Agenten arbeiten können</string>
-    <string name="computers_intro">Agenten führen Befehle auf deinen eigenen Computern über SSH aus, so wie du es in einem Terminal tun würdest. Die Befehle erscheinen zuerst auf einer Karte.</string>
+    <string name="computers_intro">Standardmäßig fragt Buddy vor jedem SSH-Befehl nach.</string>
+    <string name="computers_ask">Vor jedem Befehl auf %1$s fragen</string>
+    <string name="computers_trusted">Vertrauenswürdig: Buddy-Chats dürfen Befehle ohne Nachfrage ausführen</string>
+    <string name="computers_trust_title">Auf %1$s nicht mehr nachfragen?</string>
+    <string name="computers_trust_warning">Alle Buddy-Chats, auch geplante Aufgaben, können ohne Zustimmung Befehle als %1$s ausführen. Irreführende Anweisungen können Dateien offenlegen, Daten löschen oder Einstellungen ändern. Befehle stehen im Chatverlauf. Schalte die Option wieder ein, um erneut gefragt zu werden.</string>
+    <string name="computers_trust_action">Nicht mehr fragen</string>
+    <string name="computers_no_card">Ohne Nachfrage auf %1$s: %2$s</string>
     <string name="computers_mode_each">Fragt vor jedem Befehl</string>
     <string name="computers_remove_text">Agenten erreichen ihn nicht mehr. Buddys Schlüssel bleibt in seiner authorized_keys, bis du ihn dort entfernst.</string>
     <string name="computers_add">Computer hinzufügen</string>
